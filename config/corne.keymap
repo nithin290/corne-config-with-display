@@ -132,7 +132,7 @@
 
         Gal {
             bindings = <
-&kp GRAVE  &kp B        &kp L        &kp D         &kp C         &kp V     &kp J    &kp F         &kp O         &kp U        &kp DEL      &none
+&kp GRAVE  &kp B        &kp L        &kp D         &kp C         &kp V     &kp J    &kp F         &kp O         &kp U        &kp SQT      &kp DEL
 &kp TAB    &hml LGUI N  &hml LALT R  &hml LSHFT T  &hml LCTRL S  &kp G     &kp Y    &hmr RCTRL H  &hmr RSHFT A  &hmr RALT E  &hmr RGUI I  &kp SEMI
 &tog 1     &kp X        &kp Q        &kp M         &kp W         &kp Z     &kp K    &kp P         &kp COMMA     &kp DOT      &kp FSLH     &none
                                      &kp ENTER     &kp BSPC      &td_nav   &td_num  &kp SPACE     &kp ESC
